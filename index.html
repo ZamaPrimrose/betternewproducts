@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better New Products | Innovative Solutions for Modern Living</title>
+    <meta name="description" content="Discover cutting-edge products that enhance your daily life. Better New Products brings you innovative solutions for modern living.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-rocket"></i>
+                Better<span>NewProducts</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Innovative Products for Modern Living</h1>
+            <p>Discover cutting-edge solutions that enhance your daily life. Better New Products brings you the latest innovations designed to simplify, improve, and inspire.</p>
+            <a href="#products" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Check out our latest and most popular innovative products</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Wireless Earbuds">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h3 class="product-name">Quantum Sound Pro Earbuds</h3>
+                        <p class="product-description">Experience crystal-clear audio with our noise-cancelling wireless earbuds.</p>
+                        <div class="product-price">$149.99</div>
+                        <button class="btn btn-primary view-product-btn" data-product="Quantum Sound Pro Earbuds">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Smart Watch">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Wearables</div>
+                        <h3 class="product-name">Aura Smart Fitness Watch</h3>
+                        <p class="product-description">Track your health and stay connected with this advanced smartwatch.</p>
+                        <div class="product-price">$199.99</div>
+                        <button class="btn btn-primary view-product-btn" data-product="Aura Smart Fitness Watch">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558089687-f282ffcbc0d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Smart Home Device">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Smart Home</div>
+                        <h3 class="product-name">Nexus Home Controller</h3>
+                        <p class="product-description">Control your entire home with this intuitive smart home hub.</p>
+                        <div class="product-price">$129.99</div>
+                        <button class="btn btn-primary view-product-btn" data-product="Nexus Home Controller">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Portable Speaker">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h3 class="product-name">Bass Boost Portable Speaker</h3>
+                        <p class="product-description">Powerful sound in a compact, waterproof design for any adventure.</p>
+                        <div class="product-price">$89.99</div>
+                        <button class="btn btn-primary view-product-btn" data-product="Bass Boost Portable Speaker">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Product Categories</h2>
+                <p>Browse our products by category to find exactly what you need</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="Audio">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3 class="category-name">Audio</h3>
+                    <p>Headphones, speakers, and audio accessories</p>
+                </div>
+                <div class="category-card" data-category="Tech Gadgets">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3 class="category-name">Tech Gadgets</h3>
+                    <p>Innovative gadgets for work and play</p>
+                </div>
+                <div class="category-card" data-category="Smart Home">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="category-name">Smart Home</h3>
+                    <p>Devices to automate and enhance your home</p>
+                </div>
+                <div class="category-card" data-category="Fitness">
+                    <div class="category-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 class="category-name">Fitness</h3>
+                    <p>Wearables and equipment for an active lifestyle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Our Team">
+                </div>
+                <div class="about-content">
+                    <h2>About Better New Products</h2>
+                    <p>We are passionate about discovering and sharing innovative products that make life better. Our team of experts carefully selects each item in our collection based on quality, functionality, and design.</p>
+                    <p>Founded in 2020, we've helped thousands of customers find products that solve everyday problems and bring joy to their lives.</p>
+                    <button class="btn btn-primary" id="learn-more-btn">Learn More About Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our team for any questions or support</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Innovation Drive, Tech City</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@betternewproducts.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="call-us-btn">Call Us Now</button>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter to receive the latest product updates and exclusive offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Better New Products</h3>
+                    <p>Bringing you the latest innovative products to enhance your daily life.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@betternewproducts.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Better New Products. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h2 id="modalProductName">Product Name</h2>
+            <div id="modalProductContent">
+                <!-- Product details will be inserted here -->
+            </div>
+            <button class="btn btn-primary" id="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- About Us Modal -->
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h2>More About Better New Products</h2>
+            <p>We are dedicated to curating the most innovative and useful products on the market. Our mission is to help you discover items that truly make a difference in your daily life.</p>
+            <p>Our team consists of product experts, designers, and tech enthusiasts who test and evaluate every product before adding it to our collection.</p>
+            <p>We believe that the right product can transform ordinary experiences into extraordinary ones, and we're committed to bringing those transformative products to you.</p>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
