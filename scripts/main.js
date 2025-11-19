@@ -59,44 +59,44 @@ document.querySelectorAll('.view-product-btn').forEach(button => {
         
         // Generate product details based on product name
         let productDetails = '';
-        if (productName === 'Quantum Sound Pro Earbuds') {
+        if (productName === 'Better Life Essential Oil') {
             productDetails = `
-                <p>Experience crystal-clear audio with our noise-cancelling wireless earbuds.</p>
+                <p>Premium quality essential oil for a healthier lifestyle and improved wellbeing.</p>
                 <ul>
-                    <li>Active Noise Cancellation</li>
-                    <li>30-hour battery life</li>
-                    <li>Wireless charging case</li>
-                    <li>Water and sweat resistant (IPX7)</li>
+                    <li>100% Pure Essential Oil</li>
+                    <li>200ml Bottle</li>
+                    <li>Natural Ingredients</li>
+                    <li>Promotes Relaxation & Wellness</li>
                 </ul>
             `;
-        } else if (productName === 'Aura Smart Fitness Watch') {
+        } else if (productName === 'Better Life Aromatherapy Blend') {
             productDetails = `
-                <p>Track your health and stay connected with this advanced smartwatch.</p>
+                <p>Specialty aromatherapy blend to enhance your daily routine and promote relaxation.</p>
                 <ul>
-                    <li>Heart rate monitoring</li>
-                    <li>Sleep tracking</li>
-                    <li>GPS and activity tracking</li>
-                    <li>7-day battery life</li>
+                    <li>Expertly Crafted Blend</li>
+                    <li>200ml Premium Bottle</li>
+                    <li>Multiple Scent Options</li>
+                    <li>Ideal for Diffusers</li>
                 </ul>
             `;
-        } else if (productName === 'Nexus Home Controller') {
+        } else if (productName === 'Daily Wellness Capsules') {
             productDetails = `
-                <p>Control your entire home with this intuitive smart home hub.</p>
+                <p>Comprehensive daily supplement for optimal health and vitality.</p>
                 <ul>
-                    <li>Voice control compatible</li>
-                    <li>Supports 100+ smart devices</li>
-                    <li>Easy setup with mobile app</li>
-                    <li>Energy usage monitoring</li>
+                    <li>30-day Supply</li>
+                    <li>All-natural Ingredients</li>
+                    <li>Easy-to-swallow Capsules</li>
+                    <li>Third-party Tested</li>
                 </ul>
             `;
-        } else if (productName === 'Bass Boost Portable Speaker') {
+        } else if (productName === 'Smart Fitness Kit') {
             productDetails = `
-                <p>Powerful sound in a compact, waterproof design for any adventure.</p>
+                <p>Advanced fitness equipment with smart tracking technology.</p>
                 <ul>
-                    <li>360-degree sound</li>
-                    <li>24-hour playtime</li>
-                    <li>Bluetooth 5.0</li>
-                    <li>IP67 waterproof and dustproof</li>
+                    <li>Smart Tracking Sensors</li>
+                    <li>Mobile App Integration</li>
+                    <li>Adjustable Resistance</li>
+                    <li>Portable Design</li>
                 </ul>
             `;
         }
